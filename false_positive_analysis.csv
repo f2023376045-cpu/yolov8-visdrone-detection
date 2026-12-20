@@ -1,0 +1,3 @@
+Model,True positives,False positives,Missed objects,FP per image,Precision,Recall
+Baseline (class mapped),330,152,4158,1.5,0.685,0.074
+Fine-tuned,1722,870,2847,8.7,0.664,0.377

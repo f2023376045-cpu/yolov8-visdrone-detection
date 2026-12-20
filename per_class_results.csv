@@ -1,0 +1,11 @@
+class,mAP@0.5,mAP@0.5:0.95
+car,0.656,0.396
+bus,0.488,0.32
+truck,0.306,0.186
+van,0.294,0.182
+motor,0.218,0.083
+pedestrian,0.205,0.078
+tricycle,0.139,0.073
+awning-tricycle,0.138,0.072
+people,0.108,0.034
+bicycle,0.061,0.024

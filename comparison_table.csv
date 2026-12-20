@@ -1,0 +1,4 @@
+Model,Precision,Recall,mAP@0.5,mAP@0.5:0.95,Inference (ms),Total per image (ms),FPS
+Baseline (raw),0.0241,0.1333,0.0108,0.0052,6.0019,8.398,119.0762
+Baseline (class mapped),0.2099,0.0848,0.0623,0.033,6.0019,8.398,119.0762
+Fine-tuned,0.3863,0.2892,0.2613,0.1448,5.9089,8.4319,118.5979

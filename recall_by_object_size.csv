@@ -1,0 +1,4 @@
+size,objects in sample,baseline recall,fine-tuned recall
+tiny (below 16 px),3187,0.014,0.234
+small (16 to 32 px),1042,0.173,0.681
+medium or larger,340,0.336,0.785
